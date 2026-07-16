@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+virt/
+env/
+
+# Secrets
+.env
+.env.example
+.env.transcribe_me
+
+# Database (holds user accounts)
+storage/*.db
+
+# App storage (uploads & transcripts are user data)
+storage/uploads/*
+storage/transcripts/*
+!storage/uploads/.gitkeep
+!storage/transcripts/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
